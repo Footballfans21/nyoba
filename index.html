@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<script src="js/script.js"></script>
+
+<body>
+
+    <!-- Navbar (dipindah dari <head> ke <body>) -->
+    <div class="container">
+
+        <div class="search-group">
+            <input class="search" type="text" placeholder="Cari Produk">
+            <button class="cari" type="submit"><img src="images/search-interface-symbol.png" alt="Cari"></button>
+        </div>
+    </div>
+
+    <div class="iklan-wrapper">
+        <div class="iklan">
+            <div class="iklan-track">
+                <div class="iklan-item" id="iklan-1-trigger" style="cursor: pointer;">
+                    <img src="images/iklan1.jpeg" class="img-mobile" alt="Iklan 1 HP">
+                    <img src="images/iklan1_dekstop.jpeg" class="img-desktop" alt="Iklan 1 Desktop">
+                </div>
+                <div class="iklan-item">
+                    <img src="URL_GAMBAR_IKLAN_2_HP" class="img-mobile" alt="Iklan 2 HP">
+                    <img src="URL_GAMBAR_IKLAN_2_DESKTOP" class="img-desktop" alt="Iklan 2 Desktop">
+                </div>
+                <div class="iklan-item">
+                    <img src="URL_GAMBAR_IKLAN_3_HP" class="img-mobile" alt="Iklan 3 HP">
+                    <img src="URL_GAMBAR_IKLAN_3_DESKTOP" class="img-desktop" alt="Iklan 3 Desktop">
+                </div>
+            </div>
+        </div>
+        <div class="iklan-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <!-- Modal Pop Up Iklan 1 -->
+    <div id="popup-iklan-1" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close">&times;</button>
+            <div class="popup-img-box">
+                <img src="images/iklan1.jpeg" alt="Produk Iklan 1">
+            </div>
+            <div class="popup-desc">
+                <h3>Paket Rame-Rame</h3>
+                <p>Paket Berisi:</p>
+                <ul class="isi_iklan1">
+                    <li>1 Bucket Ayam Goreng (Bebas Pilih)</li>
+                    <li>1 Soda</li>
+                    <li>2 Small Beef Burger</li>
+                </ul>
+            </div>
+            <a href="#" class="btn-beli">Beli Sekarang</a>
+        </div>
+    </div>
+
+    <div class="katalog-produk">
+
+        <!-- Produk 1 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="https://static.wixstatic.com/media/0e0314_defacf16c0c04edc8087bf216b9524bb~mv2.jpg/v1/fill/w_924,h_1104,al_c,q_85,enc_avif,quality_auto/0e0314_defacf16c0c04edc8087bf216b9524bb~mv2.jpg" alt="Produk 1">
+            </div>
+            <p class="nama-produk">KFC</p>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="" alt="Produk 2">
+            </div>
+            <p class="nama-produk">Nama Produk</p>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="" alt="Produk 3">
+            </div>
+            <p class="nama-produk">Nama Produk</p>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="" alt="Produk 4">
+            </div>
+            <p class="nama-produk">Nama Produk</p>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="" alt="Produk 5">
+            </div>
+            <p class="nama-produk">Nama Produk</p>
+        </div>
+
+        <!-- Produk 6 -->
+        <div class="card-produk">
+            <div class="img-box">
+                <img src="" alt="Produk 6">
+            </div>
+            <p class="nama-produk">Nama Produk</p>
+        </div>
+
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="beranda">
+            <img src="images/home.svg" alt="home">
+        </a>
+        <a href="#Keranjang" class="nav-item">
+            <img src="images/cart.svg" alt="keranjang">
+        </a>
+        <a href="akun.html" class="nav-item">
+            <img src="images/user.svg" alt="akun">
+        </a>
+    </nav>
+</body>
+</html>
