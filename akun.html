@@ -8,7 +8,73 @@
 </head>
 <body>
     <div class="profil">
+        <img src="images/pfp.png" class="profil-img" alt="Foto Profil">
+        <p class="profil-name">Guest</p>
     </div>
+
+    <div class="login-container">
+        <div class="login-btn" id="login-trigger">
+            <p>Masuk</p>
+        </div>
+    </div>
+
+    <!-- Pop Up Login -->
+    <div id="popup-login" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close" id="popup-close-btn">&times;</button>
+            <h3 style="margin-top: 0; margin-bottom: 20px; font-size: 22px;">Masuk Akun</h3>
+            <form class="login-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Masukkan username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Masukkan password" required>
+                </div>
+                <button type="submit" class="btn-submit-login">Masuk</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const loginTrigger = document.getElementById('login-trigger');
+            const popupLogin = document.getElementById('popup-login');
+            const popupCloseBtn = document.getElementById('popup-close-btn');
+
+            if (loginTrigger && popupLogin) {
+                loginTrigger.addEventListener('click', () => {
+                    popupLogin.classList.add('active');
+                });
+
+                const closePopup = () => {
+                    popupLogin.classList.remove('active');
+                };
+
+                if (popupCloseBtn) {
+                    popupCloseBtn.addEventListener('click', closePopup);
+                }
+
+                popupLogin.addEventListener('click', (e) => {
+                    if (e.target === popupLogin) {
+                        closePopup();
+                    }
+                });
+            }
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+
 
     <nav class="bottom-nav">
         <a href="index.html" class="nav-item">
@@ -21,5 +87,7 @@
             <img src="images/user.svg">
         </a>
     </nav>
+
+
 </body>
 </html>

@@ -41,24 +41,195 @@ body::-webkit-scrollbar {
     object-fit: contain;
 }
 
-.bottom-nav .nav-item.active::after {
-    content: '';
-    position: absolute;
-    bottom: 6px;
-    width: 32px;
-    height: 3px;
-    background-color: #000000;
-    border-radius: 2px;
+@media (max-width: 768px) {
+    .bottom-nav .nav-item.active::after {
+        content: '';
+        position: absolute;
+        bottom: 6px;
+        width: 32px;
+        height: 3px;
+        background-color: #000000;
+        border-radius: 2px;
+    }
 }
 
 .profil {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 20px;
     border: 2px solid black;
     border-radius: 40px;
-    padding: 12px 20px;
+    padding: 15px 30px;
     margin: 30px 30px 0 30px;
-    height: 200px;
-    flex-wrap: wrap;
+    height: auto;
+    min-height: 120px;
+}
+
+.profil-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.profil-name {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #000;
+    margin: 0;
+}
+
+.login-container {
+    margin: 20px 30px 0 30px;
+}
+
+.login-btn {
+    border: 2px solid black;
+    border-radius: 40px;
+    padding: 12px 30px;
+    background-color: #ffffff;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.login-btn p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #000;
+}
+
+/* Styling Modal Pop Up Login */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.popup-overlay.active {
+    display: flex;
+}
+
+.popup-content {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 25px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.popup-close {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 36px;
+    height: 36px;
+    background-color: #ffffff;
+    border: 2px solid black;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.popup-close:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.1);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    height: 44px;
+    padding: 0 15px;
+    border: 2px solid black;
+    border-radius: 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.btn-submit-login {
+    width: 100%;
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border: 2px solid black;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit-login:hover {
+    background-color: #218838;
+}
+
+@media (max-width: 768px) {
+    .profil {
+        margin: 15px;
+        padding: 12px 20px;
+        border-radius: 25px;
+        gap: 15px;
+    }
+    .profil-img {
+        width: 70px;
+        height: 70px;
+    }
+    .profil-name {
+        font-size: 18px;
+    }
+    .login-container {
+        margin: 15px;
+    }
 }
