@@ -57,7 +57,7 @@ body::-webkit-scrollbar {
     display: flex;
     align-items: center;
     gap: 20px;
-    border: 2px solid black;
+    border: 1px solid #555;
     border-radius: 40px;
     padding: 15px 30px;
     margin: 30px 30px 0 30px;
@@ -84,7 +84,7 @@ body::-webkit-scrollbar {
 }
 
 .login-btn {
-    border: 2px solid black;
+    border: 1px solid #555;
     border-radius: 40px;
     padding: 12px 30px;
     background-color: #ffffff;
@@ -188,7 +188,7 @@ body::-webkit-scrollbar {
     width: 100%;
     height: 44px;
     padding: 0 15px;
-    border: 2px solid black;
+    border: 1px solid #555;
     border-radius: 12px;
     font-size: 14px;
     box-sizing: border-box;
@@ -197,7 +197,7 @@ body::-webkit-scrollbar {
 
 .btn-submit-login {
     width: 100%;
-    background-color: #28a745;
+    background-color: #8E1523;
     color: white;
     text-align: center;
     padding: 12px 0;
@@ -209,10 +209,6 @@ body::-webkit-scrollbar {
     cursor: pointer;
     margin-top: 10px;
     transition: background-color 0.2s ease;
-}
-
-.btn-submit-login:hover {
-    background-color: #218838;
 }
 
 @media (max-width: 768px) {

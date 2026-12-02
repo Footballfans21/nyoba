@@ -28,7 +28,7 @@ body::-webkit-scrollbar {
     display: flex;
     height: 50px;
     margin-top: 20px;
-    margin-bottom: 1        px;
+    margin-bottom: 1px;
 }
 
 .filter-group {
@@ -141,12 +141,29 @@ body::-webkit-scrollbar {
     height: 8px;
     background-color: #d1d1d1;
     border-radius: 50%;
+    cursor: pointer;
     transition: background-color 0.3s ease, transform 0.3s ease;
+    
 }
 
 .dot.active {
     background-color: black;
     transform: scale(1.2);
+    
+}
+
+.katalog-section {
+    margin: 30px;
+}
+
+.katalog-title {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #000;
+    margin-bottom: 15px;
+    border-bottom: 2px solid black;
+    padding-bottom: 8px;
 }
 
 /* ===== Katalog ===== */
@@ -154,7 +171,7 @@ body::-webkit-scrollbar {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 20px;
-    margin: 30px;
+    margin-bottom: 30px;
 }
 
 .card-produk {
@@ -165,6 +182,8 @@ body::-webkit-scrollbar {
     flex-direction: column;
     align-items: center;
     background-color: #fff;
+    text-decoration: none;
+    color: inherit;
 }
 
 .img-box {
@@ -182,11 +201,24 @@ body::-webkit-scrollbar {
 }
 
 .nama-produk {
-    margin-top: 20px;
-    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
     text-align: center;
-    font-family:system-ui;
-    font-size: large;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.harga-produk {
+    margin: 0 0 5px 0;
+    text-align: center;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    color: #333;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
 }
 
 /* ===== Pengaturan Gambar Iklan (Desktop vs Mobile) ===== */
@@ -205,6 +237,39 @@ body::-webkit-scrollbar {
 }
 .iklan-item .img-mobile {
     display: none;
+}
+
+/* ===== Bottom Navigation ===== */
+.bottom-nav {
+    position: fixed;
+    text-decoration: none;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #ffffff;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+}
+
+.bottom-nav .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 100%;
+    flex: 1;
+    text-decoration: none;
+}
+
+.bottom-nav img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
 }
 
 /* ===== Tampilan HP / tablet kecil ===== */
@@ -249,60 +314,51 @@ body::-webkit-scrollbar {
         display: block;
     }
 
+    .katalog-section {
+        margin: 10px;
+    }
+
+    .katalog-title {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
     .katalog-produk {
         grid-template-columns: repeat(2, 1fr);   /* 2 kolom di HP */
-        gap: 12px;
-        margin: 15px;
+        gap: 10px;
+        margin: 0;
+    }
+
+    .card-produk {
+        padding: 8px;
+        border-radius: 15px;
     }
 
     .img-box {
-        height: 150px;
-    }
-}
-
-
-.bottom-nav {
-      position: fixed;
-      text-decoration: none;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 60px;
-      background-color: #ffffff;
-      border-top: 2px solid black;
-      display: flex;
-      justify-content: space-around; /* Bagi jarak tiap tab secara merata */
-      align-items: center;
-      z-index: 1000; /* Pastikan tab selalu di lapisan paling depan */
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        border-radius: 10px;
     }
 
-.bottom-nav .nav-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      height: 100%;
-      flex: 1;
-      text-decoration: none;
+    .nama-produk {
+        margin-top: 10px;
+        font-size: 14px;
     }
 
-.bottom-nav .nav-item img {
-      width: 25px;
-      height: 25px;
-      object-fit: contain;
+    .harga-produk {
+        font-size: 13px;
     }
 
-@media (max-width: 768px) {
     .bottom-nav .nav-item.active::after {
-          content: '';
-          position: absolute;
-          bottom: 6px;
-          width: 32px;
-          height: 3px;
-          background-color: #000000;
-          border-radius: 2px;
-        }
+        content: '';
+        position: absolute;
+        bottom: 6px;
+        width: 32px;
+        height: 3px;
+        background-color: #000000;
+        border-radius: 2px;
+    }
 }
 
 /* ===== Pop Up Iklan 1 ===== */
@@ -402,7 +458,7 @@ body::-webkit-scrollbar {
 
 .btn-beli {
     width: 100%;
-    background-color: #28a745;
+    background-color: #8E1523;
     color: white;
     text-align: center;
     padding: 12px 0;
@@ -412,10 +468,6 @@ body::-webkit-scrollbar {
     font-size: 16px;
     border: 2px solid black;
     transition: background-color 0.2s ease;
-}
-
-.btn-beli:hover {
-    background-color: #218838;
 }
 
 .isi_iklan1 {
