@@ -62,31 +62,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
     startAutoScroll();
 
-    const iklan1Trigger = document.getElementById('iklan-1-trigger');
-    const popupModal = document.getElementById('popup-iklan-1');
-    const popupClose = document.querySelector('.popup-close');
+    // Helper untuk Modal Pop Up Iklan 1, 2, 3
+    const setupIklanPopup = (triggerId, modalId) => {
+        const trigger = document.getElementById(triggerId);
+        const modal = document.getElementById(modalId);
+        if (!trigger || !modal) return;
 
-    if (iklan1Trigger && popupModal) {
-        iklan1Trigger.addEventListener('click', () => {
-            popupModal.classList.add('active');
+        const closeBtn = modal.querySelector('.popup-close');
+
+        trigger.addEventListener('click', () => {
+            modal.classList.add('active');
             clearInterval(autoScrollInterval);
         });
 
         const closeModal = () => {
-            popupModal.classList.remove('active');
+            modal.classList.remove('active');
             startAutoScroll();
         };
 
-        if (popupClose) {
-            popupClose.addEventListener('click', closeModal);
+        if (closeBtn) {
+            closeBtn.addEventListener('click', closeModal);
         }
 
-        popupModal.addEventListener('click', (e) => {
-            if (e.target === popupModal) {
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
                 closeModal();
             }
         });
-    }
+    };
+
+    setupIklanPopup('iklan-1-trigger', 'popup-iklan-1');
+    setupIklanPopup('iklan-2-trigger', 'popup-iklan-2');
+    setupIklanPopup('iklan-3-trigger', 'popup-iklan-3');
 
     // Modal Pop Up Produk Interactivity
     const productTriggers = document.querySelectorAll('.product-trigger');

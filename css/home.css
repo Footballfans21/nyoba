@@ -22,6 +22,7 @@ body::-webkit-scrollbar {
     border-radius: 40px;
     padding: 12px 20px;
     margin: 30px 30px 0 30px;
+    background-color: #8E1523;
 }
 
 .merk {
@@ -29,6 +30,7 @@ body::-webkit-scrollbar {
     height: 50px;
     margin-top: 20px;
     margin-bottom: 1px;
+    margin-left: 30px;
 }
 
 .filter-group {
@@ -62,10 +64,11 @@ body::-webkit-scrollbar {
 }
 
 .cari {
-    background-color: white;
+    background-color: transparent;
     border: none;
     cursor: pointer;
     flex-shrink: 0;
+    padding: 0 10px;
 }
 
 .cari img {
@@ -73,6 +76,7 @@ body::-webkit-scrollbar {
     height: 20px;
     object-fit: contain;
     display: block;
+    filter: brightness(0) invert(1);
 }
 
 /* ===== Iklan (Desktop: Panjang / Landscape, HP: Kotak 1080x1080) ===== */
@@ -204,7 +208,7 @@ body::-webkit-scrollbar {
     margin-top: 15px;
     margin-bottom: 5px;
     text-align: center;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: system-ui, -apple-system;
     font-size: 16px;
     font-weight: bold;
     text-decoration: none;
@@ -215,10 +219,9 @@ body::-webkit-scrollbar {
     text-align: center;
     font-family: system-ui, -apple-system, sans-serif;
     font-size: 15px;
-    color: #333;
+    color: #555;
     font-weight: 600;
     text-decoration: none;
-    color: black;
 }
 
 /* ===== Pengaturan Gambar Iklan (Desktop vs Mobile) ===== */
@@ -274,6 +277,10 @@ body::-webkit-scrollbar {
 
 /* ===== Tampilan HP / tablet kecil ===== */
 @media (max-width: 768px) {
+    .merk {
+        margin-left: 15px;
+    }
+
     .container {
         flex-wrap: wrap;
         border-radius: 25px;

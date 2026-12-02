@@ -32,13 +32,13 @@
                     <img src="images/Iklan1_mobile.jpg" class="img-mobile" alt="Iklan 1 HP">
                     <img src="images/Iklan1_dekstop.jpg" class="img-desktop" alt="Iklan 1 Desktop">
                 </div>
-                <div class="iklan-item">
-                    <img src="URL_GAMBAR_IKLAN_2_HP" class="img-mobile" alt="Iklan 2 HP">
-                    <img src="URL_GAMBAR_IKLAN_2_DESKTOP" class="img-desktop" alt="Iklan 2 Desktop">
+                <div class="iklan-item" id="iklan-2-trigger" style="cursor: pointer;">
+                    <img src="images/Iklan2_mobile.png" class="img-mobile" alt="Iklan 2 HP">
+                    <img src="images/Iklan2_dekstop.jpg" class="img-desktop" alt="Iklan 2 Desktop">
                 </div>
-                <div class="iklan-item">
-                    <img src="URL_GAMBAR_IKLAN_3_HP" class="img-mobile" alt="Iklan 3 HP">
-                    <img src="URL_GAMBAR_IKLAN_3_DESKTOP" class="img-desktop" alt="Iklan 3 Desktop">
+                <div class="iklan-item" id="iklan-3-trigger" style="cursor: pointer;">
+                    <img src="images/Iklan3_mobile.png" class="img-mobile" alt="Iklan 3 HP">
+                    <img src="images/Iklan3_dekstop.jpg" class="img-desktop" alt="Iklan 3 Desktop">
                 </div>
             </div>
         </div>
@@ -57,14 +57,53 @@
                 <img src="images/Iklan1_mobile.jpg" alt="Iklan 1">
             </div>
             <div class="popup-desc">
-                <h3>Promo Spesial Iklan 1</h3>
+                <h3>Promo Buy 1 Get 1</h3>
                 <ul>
-                    <li style="color: #555;">2 Porsi Mie Ayam</li>
+                    <li style="color: #555;">2 Porsi Mie Ayam Original</li>
                 </ul>
+                <p style="margin-left: 40px; color: #8E1523; font-weight: bold; font-family: system-ui, -apple-system;">Rp 25.000</p>
             </div>
             <a href="#" class="btn-beli">Beli Sekarang</a>
         </div>
     </div>
+
+    <!-- Modal Pop Up Iklan 2 -->
+    <div id="popup-iklan-2" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close">&times;</button>
+            <div class="popup-img-box">
+                <img src="images/Iklan2_mobile.png" alt="Iklan 2">
+            </div>
+            <div class="popup-desc">
+                <h3>Promo Couple</h3>
+                <ul>
+                    <li style="color: #555;">2 Porsi Mie Ayam Original</li>
+                    <li style="color: #555;">2 Es Teh</li>
+                </ul>
+                <p style="margin-left: 40px; color: #8E1523; font-weight: bold; font-family: system-ui, -apple-system;">Rp 30.000</p>
+            </div>
+            <a href="#" class="btn-beli">Beli Sekarang</a>
+        </div>
+    </div>
+
+    <!-- Modal Pop Up Iklan 3 -->
+    <div id="popup-iklan-3" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close">&times;</button>
+            <div class="popup-img-box">
+                <img src="images/Iklan3_mobile.png" alt="Iklan 3">
+            </div>
+            <div class="popup-desc">
+                <h3>Paket Bundling Keluarga</h3>
+                <ul>
+                    <li style="color: #555;">4 Porsi Bakso</li>
+                </ul>
+                <p style="margin-left: 40px; color: #8E1523; font-weight: bold; font-family: system-ui, -apple-system;">Rp 35.000</p>
+            </div>
+            <a href="#" class="btn-beli">Beli Sekarang</a>
+        </div>
+    </div>
+
 
 
     <!-- Modal Pop Up Produk Umum -->
@@ -146,54 +185,54 @@
         <h2 class="katalog-title">Minuman</h2>
         <div class="katalog-produk">
             <!-- Produk 7 -->
-            <a href="#" class="card-produk product-trigger" data-title="Es Teh" data-price="Rp 5.000" data-img="" data-desc="Teh manis dingin yang menyegarkan penat hari Anda.">
+            <a href="#" class="card-produk product-trigger" data-title="Es Teh" data-price="Rp 5.000" data-img="images/produk7.jpg" data-desc="Teh manis dingin yang menyegarkan penat hari Anda.">
                 <div class="img-box">
-                    <img src="" alt="Produk 7">
+                    <img src="images/produk7.jpg" alt="Produk 7">
                 </div>
                 <p class="nama-produk">Es Teh</p>
                 <p class="harga-produk">Rp 5.000</p>
             </a>
 
             <!-- Produk 8 -->
-            <a href="#" class="card-produk product-trigger" data-title="Es Jeruk" data-price="Rp 5.000" data-img="" data-desc="Perasan jeruk segar asli penuh vitamin C dengan es batu menyegarkan.">
+            <a href="#" class="card-produk product-trigger" data-title="Es Jeruk" data-price="Rp 5.000" data-img="images/produk8.jpg" data-desc="Perasan jeruk segar asli penuh vitamin C dengan es batu menyegarkan.">
                 <div class="img-box">
-                    <img src="" alt="Produk 8">
+                    <img src="images/produk8.jpg" alt="Produk 8">
                 </div>
                 <p class="nama-produk">Es Jeruk</p>
                 <p class="harga-produk">Rp 5.000</p>
             </a>
 
             <!-- Produk 9 -->
-            <a href="#" class="card-produk product-trigger" data-title="Es Campur" data-price="Rp 8.000" data-img="" data-desc="Es campur kaya isi dengan buah segar, agar-agar, dan sirup manis spesial.">
+            <a href="#" class="card-produk product-trigger" data-title="Es Campur" data-price="Rp 8.000" data-img="images/produk9.jpg" data-desc="Es campur kaya isi dengan buah segar, agar-agar, dan sirup manis spesial.">
                 <div class="img-box">
-                    <img src="" alt="Produk 9">
+                    <img src="images/produk9.jpg" alt="Produk 9">
                 </div>
                 <p class="nama-produk">Es Campur</p>
                 <p class="harga-produk">Rp 8.000</p>
             </a>
 
             <!-- Produk 10 -->
-            <a href="#" class="card-produk product-trigger" data-title="Kopi" data-price="Rp 5.000" data-img="" data-desc="Kopi hitam pilihan dengan aroma khas yang membangkitkan semangat.">
+            <a href="#" class="card-produk product-trigger" data-title="Kopi" data-price="Rp 5.000" data-img="images/produk10.png" data-desc="Kopi hitam pilihan dengan aroma khas yang membangkitkan semangat.">
                 <div class="img-box">
-                    <img src="" alt="Produk 10">
+                    <img src="images/produk10.png" alt="Produk 10">
                 </div>
                 <p class="nama-produk">Kopi</p>
                 <p class="harga-produk">Rp 5.000</p>
             </a>
 
             <!-- Produk 11 -->
-            <a href="#" class="card-produk product-trigger" data-title="Air Mineral" data-price="Rp 3.000" data-img="" data-desc="Air mineral bersih dan menyegarkan untuk melepas dahaga.">
+            <a href="#" class="card-produk product-trigger" data-title="Air Mineral" data-price="Rp 3.000" data-img="images/produk11.png" data-desc="Air mineral bersih dan menyegarkan untuk melepas dahaga.">
                 <div class="img-box">
-                    <img src="" alt="Produk 11">
+                    <img src="images/produk11.png" alt="Produk 11">
                 </div>
                 <p class="nama-produk">Air Mineral</p>
                 <p class="harga-produk">Rp 3.000</p>
             </a>
 
             <!-- Produk 12 -->
-            <a href="#" class="card-produk product-trigger" data-title="Es Degan" data-price="Rp 10.000" data-img="" data-desc="Kelapa muda murni segar langsung dari buahnya dengan es batu.">
+            <a href="#" class="card-produk product-trigger" data-title="Es Degan" data-price="Rp 10.000" data-img="images/produk12.png" data-desc="Kelapa muda murni segar langsung dari buahnya dengan es batu.">
                 <div class="img-box">
-                    <img src="" alt="Produk 12">
+                    <img src="images/produk12.png" alt="Produk 12">
                 </div>
                 <p class="nama-produk">Es Degan</p>
                 <p class="harga-produk">Rp 10.000</p>
@@ -205,7 +244,7 @@
         <a href="index.html" class="nav-item active">
             <img src="images/home.svg" alt="home">
         </a>
-        <a href="#Keranjang" class="nav-item">
+        <a href="keranjang.html" class="nav-item">
             <img src="images/cart.svg" alt="keranjang">
         </a>
         <a href="akun.html" class="nav-item">
